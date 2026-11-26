@@ -105,9 +105,41 @@ Document and close the process.
 --------------------------------------------------------
 
 GIT COMMANDS:
-1.git clone https://github.com/Parvinder0001/WanderWay.git\n
+1.git clone https://github.com/Parvinder0001/WanderWay.git
 2.git checkout -b Sahil-features
 3.git commit -m "add features"
 4.git push Sahil-features
 
 -----------------------------------------------------------
+
+CHECKLIST:
+
+Hub Activity Checklist
+Copy the following into your GitHub repository's TASKS.md file:
+
+
+markdown
+
+# Project Activity Checklist
+
+## ✅ Completed Activities
+- [x] Project repository created
+- [x] README.md file updated
+- [x] Project structure created
+- [x] Initial code committed
+- [x] Documentation completed
+
+## ⏳ Pending Activities
+- [ ] Complete application development
+- [ ] Perform code review
+- [ ] Fix reported bugs
+- [ ] Perform testing
+- [ ] Update project documentation
+- [ ] Final deployment
+
+
+## 📊 Progress Summary
+- Total Activities: 11
+- Completed: 5
+- Pending: 6
+- Completion: 45.45%
