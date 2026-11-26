@@ -105,7 +105,7 @@ Document and close the process.
 --------------------------------------------------------
 
 GIT COMMANDS:
-1.git clone https://github.com/Parvinder0001/WanderWay.git
+1.git clone https://github.com/Parvinder0001/WanderWay.git\n
 2.git checkout -b Sahil-features
 3.git commit -m "add features"
 4.git push Sahil-features
